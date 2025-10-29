@@ -1,0 +1,443 @@
+@media screen and (max-width:1440px) {
+    .migration .migration-right {
+        right: -50px;
+        left: 100px
+    }
+}
+
+@media screen and (max-width:1199px) {
+    .header #navbar_main .main li {
+        margin-left: 30px;
+        margin-right: 0
+    }
+    .banner .right-vactor {
+        display: none
+    }
+    .banner .left-vactor {
+        display: none
+    }
+    .core_value .core_value_inner {
+        height: 270px
+    }
+}
+
+@media screen and (max-width:1024px) {
+    .header #navbar_main .main li {
+        margin-left: 25px;
+        margin-right: 0
+    }
+    .contact {
+        height: 80vh;
+        background-size: 40%
+    }
+    .banner .left-vactor img {
+        width: 35%
+    }
+    .banner .right-vactor img {
+        width: 35%
+    }
+    .banner .right-vactor {
+        display: none
+    }
+    .banner .left-vactor {
+        display: none
+    }
+    .services .service-detail-num h3 {
+        font-size: 35px
+    }
+    .services .service-detail-text h4 {
+        font-size: 16px
+    }
+    .team-bg {
+        padding: 100px 0
+    }
+    .migration .migration-right {
+        right: -20px;
+        left: 90px
+    }
+}
+
+@media screen and (max-width:991px) {
+    .header{
+        display: block;
+    }
+    .header-pc{
+        display: none;
+    }
+    .se-pre-con {
+        background-size: 50%
+    }
+    .banner h3 {
+        z-index: 0
+    }
+    .icons .icon-image {
+        background: #5e54b5;
+        width: 20%;
+        top: -40px;
+        left: 40%
+    }
+    .icons .icon-box {
+        height: 180px
+    }
+    .counter-head .fa-2x {
+        font-size: 30px
+    }
+    .counter-head .count-title {
+        font-size: 30px
+    }
+    .counter-head .count-text {
+        font-size: 15px;
+        margin-top: 5px
+    }
+    .migration .migration-right {
+        right: -20px;
+        left: 40px;
+        top: 240px
+    }
+    .journey .journey-inner {
+        height: 300px
+    }
+    .cta .cta-btn a {
+        padding: 15px 20px;
+        font-size: 18px
+    }
+    .cta .cta-text h2 {
+        font-size: 30px
+    }
+    .security .security-inner .security-inner-img {
+        border: 2px solid #e57f39;
+        width: 100%;
+        height: 28%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0
+    }
+    .security .security-inner .security-inner-img .pixel {
+        font-size: 25px
+    }
+    .cloud-solution .solution-inner {
+        height: 530px
+    }
+    .why_azure .why_azure_inner {
+        height: 250px
+    }
+    .team-bg {
+        padding: 20px 0
+    }
+    .empowering {
+        background-position: top 110px right;
+        background-size: cover
+    }
+    .business-plan .nav-tabs .nav-item {
+        display: flex;
+        max-width: 25%;
+        flex: 0 0 25%;
+        justify-content: center;
+        align-items: center;
+        font-size: 14px
+    }
+    .blogs .blogs_inner {
+        height: 520px
+    }
+    .core_value .core_value_inner {
+        height: 200px;
+        margin-bottom: 25px
+    }
+    .blog-section .blog-inner button {
+        left: 27%
+    }
+    .mobile-offcanvas.show button {
+        background: 0 0;
+        border: 0;
+        font-size: 40px;
+        font-weight: 600;
+        color: #fff
+    }
+    .mobile-offcanvas.show button:focus {
+        outline: 0;
+        box-shadow: none
+    }
+}
+
+@media screen and (max-width:767px) {
+    .se-pre-con {
+        background-size: 40%
+    }
+    .services .left-star {
+        top: 750px;
+        left: 80px
+    }
+    .icons .icon-box {
+        height: 180px;
+        margin: 70px 0
+    }
+    .icons .icon-image {
+        top: 0
+    }
+    .our-service .inner-service {
+        background: #211c4638;
+        padding: 50px;
+        margin: 15px 0
+    }
+    .our-service .inner-service img {
+        width: 15%
+    }
+    .our-service .service-vector {
+        top: 1150px;
+        left: -130px
+    }
+    .our-service .service-vector img {
+        width: 25%
+    }
+    .counter-head .fa-2x {
+        font-size: 24px;
+        display: block;
+        margin: 0 auto 10px
+    }
+    .counter-head .count-title {
+        font-size: 24px
+    }
+    .counter-head .count-text {
+        font-size: 18px;
+        margin-top: 5px
+    }
+    .cta .cta-btn {
+        margin: 20px 0
+    }
+    .expertise .expertise-img h4 {
+        font-size: 16px
+    }
+    .crm .cloud-img img {
+        width: 100%
+    }
+    .security .security-inner .col-lg-3 {
+        display: flex;
+        justify-content: start;
+        margin-bottom: 20px
+    }
+    .security .security-inner .security-inner-img {
+        width: 70px;
+        height: 70px
+    }
+    .security .security-inner .security-inner-img .pixel {
+        font-size: 30px
+    }
+    .cloud-solution .solution-inner {
+        height: 300px
+    }
+    .cta-two .cta-right-text {
+        justify-content: left;
+        margin-top: 20px
+    }
+    .blog-section .blog-inner {
+        height: 540px;
+        margin-bottom: 25px
+    }
+    .blog-section .blog-inner button {
+        left: 41%
+    }
+    .migration .migration-right {
+        display: none
+    }
+    .managed_service .managed_service_inner {
+        height: 300px;
+        margin-bottom: 20px
+    }
+    .why_azure .why_azure_inner {
+        height: 250px;
+        margin-bottom: 25px
+    }
+    .services .service-detail-num img {
+        width: 15%
+    }
+    .services .service-option {
+        padding: 20px 0
+    }
+    .related_product .related_product_inner {
+        padding: 30px
+    }
+    .team-bg {
+        padding: 100px 0;
+        background-position: top
+    }
+    .journey .journey-inner {
+        width: 70%;
+        margin: 0 auto 20px
+    }
+    .empowering {
+        background: #fff
+    }
+    .blogs .blogs_inner {
+        height: 400px
+    }
+    .contact {
+        height: 100vh;
+        background-size: 55%
+    }
+    .core_value .core_value_inner {
+        height: 180px;
+        margin-bottom: 25px
+    }
+    .cyber-list .cyber-list-inner h3 {
+        margin-top: 15px
+    }
+    .clients .owl-carousel .owl-stage-outer .item img {
+        width: 60%;
+        margin: 0 auto
+    }
+}
+
+@media screen and (max-width:580px) {
+    .blog_detail .blog_category {
+        text-align: left !important
+    }
+    .subheader .subheader-heading h1 {
+        font-size: 42px;
+        line-height: 55px;
+        color: #fff
+    }
+    .mobile-offcanvas img {
+        width: 60%
+    }
+    .security .cloud-img img {
+        width: 60%;
+        margin-bottom: 15px
+    }
+    .cloud .cloud-img img {
+        width: 90%;
+        margin-bottom: 15px
+    }
+    .software .cloud-img img {
+        width: 60%;
+        margin-bottom: 15px
+    }
+}
+
+@media screen and (max-width:480px) {
+    .se-pre-con {
+        background-size: 60%
+    }
+    .counter-head .fa-2x {
+        font-size: 35px;
+        display: block;
+        margin: 0 auto 10px
+    }
+    .counter-head .count-title {
+        font-size: 20px
+    }
+    .counter-head .count-text {
+        font-size: 14px;
+        margin-top: 5px
+    }
+    .cta .cta-btn {
+        margin: 35px 0 0;
+        text-align: left !important
+    }
+    .icons .icon-image {
+        top: 15px
+    }
+    .related_product .related_product_inner img {
+        width: 100%
+    }
+    .banner h3 {
+        font-size: 34px;
+        line-height: 46px;
+        padding: 15px
+    }
+    .banner {
+        height: 85vh
+    }
+    .about-first .history p {
+        font-size: 14px;
+        width: 100% !important
+    }
+    .cloud-solution .solution-inner {
+        height: 400px
+    }
+    .managed_service {
+        padding: 50px 0
+    }
+    .services .left-star {
+        top: 90%;
+        left: 80px
+    }
+    .header #navbar_main .main li a {
+        font-size: 16px
+    }
+}
+
+@media screen and (max-width:380px) {
+    .header .mob-logo {
+        display: inline-block;
+        width: 50%
+    }
+    .icons .icon-image {
+        top: 30px
+    }
+    .icons .icon-box {
+        height: 170px;
+        margin: 70px 0
+    }
+    .banner h3 {
+        padding: 15px;
+        font-size: 28px;
+        line-height: 42px
+    }
+    .banner {
+        height: 70vh
+    }
+    .banner h3 .button {
+        font-size: 14px;
+        line-height: 36px
+    }
+    .subheader .subheader-heading h1 {
+        font-size: 35px;
+        line-height: 50px;
+        color: #fff
+    }
+    .mobile-offcanvas img {
+        width: 65%;
+        padding: 20px
+    }
+    .header #navbar-button {
+        top: 0
+    }
+    .about-first .history {
+        padding: 20px 15px
+    }
+    .subheader .animation-one {
+        top: 150px;
+        left: 20px
+    }
+    .subheader .animation-two {
+        right: 30px
+    }
+    .subheader .animation-three {
+        top: 440px;
+        right: 140px
+    }
+    .subheader .animation-four {
+        right: 190px;
+        bottom: -30px
+    }
+    .header #navbar_main .main li a {
+        padding-left: 0
+    }
+    .blog-section .blog-inner button {
+        left: 35%
+    }
+    .business-plan .nav-tabs .nav-item {
+        max-width: 50%;
+        flex: 0 0 50%;
+        margin-bottom: 15px
+    }
+    .career-social .career-social-inner a .text-white {
+        font-size: 35px
+    }
+    .cyber-list .cyber-list-inner h3 {
+        font-size: 22px;
+        font-weight: 600;
+        margin-top: 15px
+    }
+}

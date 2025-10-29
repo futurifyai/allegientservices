@@ -1,0 +1,626 @@
+@import url('https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+body{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+    /*font-family: 'Nunito', sans-serif;*/
+    font-family: 'Overpass', sans-serif;
+}
+.header {
+    padding: 10px 0;
+    background: #ff5f40;
+}
+.header p {
+    margin: 0;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+}
+.logo_section {
+    background: #fdfdfd;
+    padding: 10px 0;
+    /*position: absolute;*/
+    top: 0;
+    width: 100%;
+    z-index: 9;
+    left: 0;
+}
+.logo_section .logo a img{
+    width: 50%;
+}
+.logo_section .col-lg-8{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+/*.logo_section .login {*/
+/*    padding-right: 10px;*/
+/*    border-right: 2px solid #000;*/
+/*}*/
+.logo_section .login a {
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 15px;
+}
+.logo_section .cart {
+    padding-left: 10px;
+}
+.logo_section .cart a {
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 10px;
+}
+.carousel{
+    z-index: 9;
+}
+.carousel-inner img {
+    width: 100%;
+    height: 83vh;
+    object-fit: cover;
+}
+
+.carousel-inner .carousel-caption {
+    bottom: 40%;
+}
+.carousel-inner .carousel-caption h3 {
+    font-size: 60px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.carousel-inner .carousel-caption p {
+    font-size: 20px;
+    margin-bottom: 0;
+    letter-spacing: .5px;
+}
+
+.home-section{
+    padding: 100px 0;
+    background-color: #f1f1f1;
+}
+.home-section h2 {
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 28px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+.home-section .first-cat h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+}
+.home-section .first-cat h4 a {
+    font-size: 14px;
+    font-weight: 400;
+    float: right;
+    text-decoration: none;
+    background: #e5803b;
+    color: #fff;
+    padding: 5px 10px;
+}
+.home-section .first-cat ul {
+    padding: 0;
+    margin: 0;
+}
+.home-section .first-cat ul li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+.home-section .first-cat ul li label {
+    margin: 0;
+    margin-left: 10px;
+    font-size: 14px;
+}
+.home-section .product-cat .product-cat-inner {
+    padding: 25px;
+   /* border: 1px solid #ccc; */
+    border-radius: 5px;
+    height: auto;
+    box-shadow: 0px 1px 4px #ccc;
+    transition: all ease .5s;
+    background-color: #fff;
+    margin-top: 30px;
+}
+.home-section .product-cat .product-cat-inner:hover {
+    /*transform: translateY(-10px);*/
+    box-shadow: 0px 1px 6px #8e8e8e;
+    background-color: #f5f5f5;
+}
+.home-section .product-cat .product-cat-inner img {
+    width: 18%;
+    margin-right: 5px;
+}
+.home-section .product-cat .product-cat-inner h4 {
+    font-size: 18px;
+    padding: 10px 0 0;
+    font-weight: 700;
+}
+.home-section .product-cat .product-cat-inner h6 {
+    font-size: 12px;
+}
+.home-section .product-cat .product-cat-inner p {
+    margin-bottom: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+.home-section .product-cat .product-cat-inner a {
+    display: block;
+    /* margin-bottom: 10px;*/
+    font-size: 14px;
+    color: #ffffff;
+    text-decoration: none;
+    width: 78px;
+}
+.home-section .product-cat .product-cat-inner button {
+    border: 0;
+    /*background: #000;*/
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 14px;
+    letter-spacing: .5px;
+    border-radius: 0;
+    background: linear-gradient(90deg, #ff5915, #fd8f36);
+    width: 98px;
+}
+.home-section .product-cat .product-cat-inner a.cross {
+    background: #ccc;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin: 0;
+    margin-top: 25px;
+}
+.home-section .product-cat .product-cat-inner label {
+    font-size: 12px;
+    margin-bottom: 0;
+}
+.home-section .product-cat .product-cat-inner select.form-control {
+    width: 70%;
+}
+.home-section .product-cat .product-cat-inner select.form-control:focus {
+    outline: 0;
+    box-shadow: none;
+    border: 1px solid #ccc;
+}
+.animation {
+    position: absolute;
+    left: 45%;
+    top: 75%;
+    z-index: 9;
+}
+.animation p {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 10px;
+    color: #fff;
+}
+.animation a {
+    color: #fff;
+    font-size: 40px;
+}
+.animation a i{
+    -webkit-animation: mover 1s infinite  alternate;
+    font-size: 40px;
+}
+@-webkit-keyframes mover {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-10px); }
+}
+@keyframes mover {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-10px); }
+}
+
+/*cart*/
+.cart2 {
+    padding: 20px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #001e36;
+    border-top: 1px solid #7467ff;
+    color: #fff;
+}
+.cart2 h4 {
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-weight: 700;
+}
+.cart2 h6 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+.cart2 .subtotal h4 {
+    font-size: 16px;
+    margin: 0;
+}
+.cart2 .rate h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+.cart2 .rate h5 {
+    font-size: 14px;
+    margin: 0;
+}
+.cart2 .subtotal .buy button {
+    border: 0;
+    background: #7467ff;
+    border-radius: 20px;
+    padding: 5px 15px;
+}
+.cart2 .subtotal .buy button a{
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+}
+.cart2 .subtotal .buy button:focus{
+    outline: 0;
+}
+
+/*signup/in*/
+#pass-changer .modal-dialog .modal-content .modal-header .modal-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+#pass-changer .modal-dialog .modal-content .modal-header button:focus {
+    border: none;
+    outline: none;
+}
+#modalLRForm .modal-dialog, #pass-changer .modal-dialog {
+    top: 200px;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .nav-tabs {
+    padding: 15px;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .nav-tabs .nav-item .nav-link.active {
+    border: 1px solid #e6803b;
+    background: #e6803b;
+    border-radius: 0;
+    color: #fff;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .nav-tabs .nav-item .nav-link {
+    border: 1px solid #ccc;
+    margin-right: 10px;
+    color: #001e36;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .tab-content .tab-pane .modal-body .form-sm, #pass-changer .modal-dialog .modal-content .modal-body .form-sm{
+    position: relative;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .tab-content .tab-pane .modal-body .form-sm i, #pass-changer .modal-dialog .modal-content .modal-body .form-sm i {
+    position: absolute;
+    left: 0;
+    padding: 11px 8px;
+    color: #868686;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .tab-content .tab-pane .modal-body .form-sm input, #pass-changer .modal-dialog .modal-content .modal-body .form-sm input {
+    padding: 18px 30px;
+    border: 0;
+    border-bottom: 1px solid #ccc;
+    border-radius: 0;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .tab-content .tab-pane .modal-body .form-sm input:focus, #pass-changer .modal-dialog .modal-content .modal-body .form-sm input:focus{
+    outline: 0;
+    /*border: 0;*/
+    box-shadow: none;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .tab-content .tab-pane .modal-body button, #pass-changer .modal-dialog .modal-content .modal-body button {
+    background: #e6803b;
+    border-radius: 0;
+    padding: 8px 20px;
+    border: 0;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .tab-content .tab-pane .modal-body button:focus, #pass-changer .modal-dialog .modal-content .modal-body button:focus{
+    outline: 0;
+    /*border: 0;*/
+    box-shadow: none;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .tab-content .tab-pane .modal-footer button {
+    color: #a9a9a9;
+    border: 0;
+    border-radius: 0;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .tab-content .tab-pane .modal-footer button:hover{
+    background-color: transparent;
+}
+#modalLRForm .modal-dialog .modal-content .modal-c-tabs .tab-content .tab-pane .modal-footer button:focus{
+    box-shadow: none;
+    outline: 0;
+}
+section.checkout {
+    background: #f1f1f1;
+    padding: 30px 0;
+}
+section.checkout .bill-section {
+    background: #fff;
+    padding: 25px;
+}
+section.checkout .bill-section .product-images img {
+    width: 100%;
+}
+section.checkout .bill-section .product-detail h5 {
+    font-size: 15px;
+    margin: 0;
+    font-weight: 600;
+}
+section.checkout .bill-section .product-detail span {
+    font-size: 14px;
+}
+section.checkout .bill-section .product-rate h4 {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 700;
+    vertical-align: sub;
+}
+section.checkout .bill-section .product-rate a {
+    color: #9c9c9c;
+    margin-left: 15px;
+    vertical-align: sub;
+}
+section.checkout .bill-section .qty p {
+    display: inline-block;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #9a9a9a;
+}
+section.checkout .bill-section .qty input {
+    border-radius: 0;
+    border: 1px solid #ccc;
+    padding: 5px;
+    width: 50%;
+}
+section.checkout .bill-section .qty input:focus {
+    outline: 0;
+}
+section.checkout .bill-section .qty form {
+    display: inline-block;
+}
+section.checkout .bill-section .qty form select {
+    border-radius: 0;
+}
+section.checkout .bill-section .qty form select:focus {
+    border-color: #ccc;
+    outline: 0;
+    box-shadow: none;
+}
+
+/*section.checkout .bill-section .promo-section {
+    padding: 10px 20px;
+}*/
+section.checkout .bill-section .promo-section form .form-group {
+    margin: 0;
+    position: relative;
+}
+section.checkout .bill-section .promo-section form .form-group input {
+    position: relative;
+    padding: 6px;
+    border-radius: 0;
+    border: 1px solid #ccc;
+    width: 50%;
+}
+section.checkout .bill-section .promo-section form .form-group input:focus{
+    outline: 0;
+    border: 1px solid #ccc;
+}
+section.checkout .bill-section .promo-section form .form-group button {
+    position: absolute;
+    padding: 6px;
+    left: 35%;
+    width: 15%;
+    border: 1px solid #fe8700;
+    background: #fe8700;
+    color: #fff;
+}
+section.checkout .bill-section .product-rate button {
+    color: #5c5858;
+    border: 0;
+    background: transparent;
+    vertical-align: sub;
+}
+section.checkout .bill-section .promo-section form .form-group button:focus{
+    outline: 0;
+}
+section.checkout .bill-section .full-price h4 {
+    font-size: 22px;
+    font-weight: 700;
+}
+section.checkout .bill-section .full-price h6 {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+section.checkout .bill-section .full-price button {
+    background: #fe8700;
+    border: 0;
+    padding: 10px;
+}
+section.checkout .bill-section .full-price button a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+}
+section.checkout .checkout-form {
+    background: #fff;
+    padding: 30px 100px;
+    margin-top: 50px;
+}
+section.checkout .checkout-form h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: .5px;
+}
+section.checkout .checkout-form button#pay-btn {
+    border: 0;
+    background: #fe8700;
+    padding: 15px 20px;
+    color: #fff;
+    font-weight: 600;
+    width: 60%;
+    margin: 0 auto;
+    display: block;
+}
+section.checkout .checkout-form button#pay-btn:focus {
+    outline: none;
+}
+section.checkout .checkout-form .card-detail {
+    background: #f1f1f1;
+    padding: 10px 0 5px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+section.checkout .checkout-form .form-group {
+    max-width: 100%;
+    width: 60%;
+    margin: 0 auto 15px;
+}
+section.checkout .checkout-form .form-group label {
+    font-size: 14px;
+    margin: 0;
+    font-weight: 500;
+}
+section.checkout .checkout-form .form-group .gst {
+    width: 80%;
+    display: inline-block;
+    margin-right: 15px;
+}
+section.checkout .checkout-form .form-group .form-control{
+    border-radius: 0;
+}
+section.checkout .checkout-form .form-group .form-control:focus{
+    box-shadow: none;
+}
+section.checkout .checkout-form .form-group p {
+    font-size: 12px;
+    margin: 0;
+}
+section.checkout .checkout-form button {
+    border: 0;
+    background: #fe8700;
+    padding: 15px 20px;
+    color: #fff;
+    font-weight: 600;
+    width: 60%;
+    margin: 0 auto;
+    display: block;
+}
+.checkout .checkout-form button:focus{
+    outline: 0;
+}
+.merchant {
+    padding: 50px 0;
+}
+/*checkout*/
+
+.profile-page {
+    padding: 100px 0;
+    background: #f1f1f1;
+}
+.profile-page .inner-profile .customer-detail {
+    background: #fff;
+    padding: 20px 30px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #000;
+    box-shadow: 0px 2px 4px #ccc;
+}
+.profile-page .inner-profile .customer-detail h4 {
+    font-size: 22px;
+    letter-spacing: .5px;
+    color: #e57f3a;
+    font-weight: 700;
+}
+.profile-page .inner-profile .customer-detail h5 {
+    font-size: 16px;
+    letter-spacing: .5px;
+}
+.profile-page .inner-profile .customer-detail h6 {
+    font-size: 16px;
+    letter-spacing: .5px;
+}
+.profile-page .inner-profile .customer-service h2 {
+    margin-bottom: 15px;
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: .5px;
+    color: #5a5a5a;
+}
+.profile-page .inner-profile .customer-service .form-control {
+    border-radius: 0;
+}
+.profile-page .inner-profile .customer-service .form-control:focus{
+    box-shadow: none;
+}
+.profile-page .inner-profile .customer-service .pagination li .page-link {
+    color: #000;
+}
+.profile-page .inner-profile .customer-service .pagination li.active .page-link {
+    background: #e6803b;
+    border: 1px solid #e6803b;
+    color: #fff;
+}
+.profile-page .inner-profile .customer-service .pagination li .page-link:focus, .profile-page .inner-profile .customer-service .pagination li.active .page-link:focus{
+    box-shadow: none;
+}
+.table-hover tbody tr:hover {
+    color: #212529;
+    background-color: rgb(255 255 255);
+}
+
+.entry {
+    border-radius: 0;
+}
+
+.entry .swal-title {
+    margin: 10px;
+    font-size: 26px;
+    color: #000;
+    font-weight: 800;
+}
+
+.entry .swal-footer {
+    margin: 0 auto 15px;
+    text-align: center;
+    padding: 0;
+}
+
+.entry .swal-footer .swal-button-container button {
+    border-radius: 0;
+    background: #ff7f35;
+    width: 100%;
+    display: block;
+}
